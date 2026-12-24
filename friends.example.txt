@@ -1,0 +1,4 @@
+# Mỗi dòng là một tài khoản hoặc một nhóm. Dòng bắt đầu bằng # sẽ bị bỏ qua.
+# Hãy tự thêm người nhận bên dưới, không dùng nguyên các ví dụ.
+# @ten_tai_khoan
+# group: Tên nhóm
